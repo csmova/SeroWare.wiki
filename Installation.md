@@ -1,4 +1,6 @@
-For users installing the standalone versions of SEROWARE, skip to the National Instruments card installation. 
+
+***
+For users installing the standalone versions of `SeroWare`, skip to the National Instruments card installation. 
 
 For users installing the advanced user version, install MATLAB R2016a. The SEROWARE software may run on other MATLAB versions, however as of writing of this user guide, its functionality has only been fully tested with R2016a. The software may be updated in feature releases. Please download the codebase and submit issues or pull requests via GitHub at https://github.com/csmova/SeroWare. 
 
