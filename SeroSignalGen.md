@@ -1,6 +1,7 @@
 Prior to acquiring any data, a waveform must be built. Throughout this user guide, the terms waveform and signal will be used interchangeably to refer to the voltage train applied to the working electrode (WE) with respect to the reference electrode (RE). A voltage waveform (Fig 2; blue trace) can be built and saved in a `.sig` file format using the SEROSIGNALGEN module. All waveforms are built in a piecewise fashion by concatenating segments of voltage vs. time functions. Currently, only linear segments are supported, but even non-linear segments can be discretized into linear segments. Future releases may contain support for non-linear waveforms.
 
 <img width="486" alt="image" src="https://github.com/csmova/SeroWare/assets/38188774/4da5315e-ca46-46d4-99cd-42aa51d7ac1f">
+
 Fig 2. Exemplary cycles of a voltage waveform (blue) and result voltammogram (red).
 
 The voltage waveform and resulting current (Fig 2; blue and red trace, respectively) both contain time segments defined as a measurement phase and a resting phase. Together, the measurement phase and resting phase sum to define a complete cycle. These time segments define how the data is processed; for example, data during the measurement phase is always saved while the resting phase data may be discarded. This is useful for voltammetry applications that use the resting phase as a ‘hold’ potential in which no electrochemical events of interest are occurring. 
